@@ -1,0 +1,4 @@
+{
+  "uid": "UID_FREE_FIRE",
+  "token": "TOKEN_FREE_FIRE"
+}
